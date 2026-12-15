@@ -7,7 +7,8 @@ The starting point for my new repositories: community files, issue templates, De
 1. Delete the workflows the project doesn't need (see below).
 2. Replace the [license](LICENSE) if the project needs a different one.
 3. If you keep `update-license.yml`, turn on **Settings → Actions → General → Allow GitHub Actions to create and approve pull requests**. It's off by default and settings aren't copied from a template.
-4. Replace this README.
+4. Upload a social preview in **Settings → General → Social preview → Edit**: a PNG, JPG or GIF under 1 MB, ideally 1280×640. It's a setting, so it isn't copied from a template.
+5. Replace this README.
 
 ## Workflows
 
