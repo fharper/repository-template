@@ -21,6 +21,7 @@ These fail with a message naming the file to delete when the project has none of
 | `check-docker.yml` | Dockerfile with hadolint | Dockerfile (also delete `.tools/hadolint/` and the `docker` entry in `.github/dependabot.yml`) |
 | `check-json.yml` | JSON syntax | JSON |
 | `check-nodejs.yml` | JavaScript with ESLint and neostandard | `package.json` (also delete `.tools/eslint/`) |
+| `check-shell.yml` | `sh`, `bash`, `dash` and `ksh` scripts with ShellCheck | shell scripts other than zsh (also delete `.tools/shellcheck/` and its line in the `pip` entry of `.github/dependabot.yml`) |
 | `check-svg.yml` | SVG files against SVG 1.1, which needs the XML declaration and SVG 1.1 DOCTYPE | SVG |
 | `check-terraform.yml` | Terraform with TFLint | Terraform |
 | `check-zsh.yml` | zsh scripts with `zsh -n` and ZShellCheck | zsh scripts (also delete `.tools/zshellcheck/` and its line in the `gomod` entry of `.github/dependabot.yml`) |

@@ -30,6 +30,7 @@ updates:
       - /.tools/check-jsonschema
       - /.tools/clang-format
       - /.tools/cppcheck
+      - /.tools/shellcheck
       - /.tools/yamllint
     schedule:
       interval: weekly
