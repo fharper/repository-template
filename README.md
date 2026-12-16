@@ -18,11 +18,12 @@ These fail with a message naming the file to delete when the project has none of
 | --- | --- | --- |
 | `check-cpp.yml` | C++ with cppcheck, and clang-format when there's a `.clang-format` | C++ (also delete `.tools/cppcheck/` and `.tools/clang-format/`, and their lines in the `pip` entry of `.github/dependabot.yml`) |
 | `check-css.yml` | CSS with stylelint | CSS (also delete `.tools/stylelint/`) |
-| `check-docker.yml` | Dockerfile with hadolint | Dockerfile (also delete `.tools/hadolint/` and the `docker` entry in `.github/dependabot.yml`) |
+| `check-docker.yml` | Dockerfile with hadolint | Dockerfile (also delete `.tools/hadolint/` and its line in the `docker` entry of `.github/dependabot.yml`) |
 | `check-json.yml` | JSON syntax | JSON |
 | `check-nodejs.yml` | JavaScript with ESLint and neostandard | `package.json` (also delete `.tools/eslint/`) |
 | `check-shell.yml` | `sh`, `bash`, `dash` and `ksh` scripts with ShellCheck | shell scripts other than zsh (also delete `.tools/shellcheck/` and its line in the `pip` entry of `.github/dependabot.yml`) |
 | `check-svg.yml` | SVG files against SVG 1.1, which needs the XML declaration and SVG 1.1 DOCTYPE | SVG |
+| `check-swift.yml` | Swift with swift-format | Swift (also delete `.tools/swift-format/` and its line in the `docker` entry of `.github/dependabot.yml`) |
 | `check-terraform.yml` | Terraform with TFLint | Terraform |
 | `check-zsh.yml` | zsh scripts with `zsh -n` and ZShellCheck | zsh scripts (also delete `.tools/zshellcheck/` and its line in the `gomod` entry of `.github/dependabot.yml`) |
 | `update-license.yml` | Copyright year in the license | Year in its license |

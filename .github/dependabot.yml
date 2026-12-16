@@ -13,7 +13,9 @@ updates:
       interval: weekly
 
   - package-ecosystem: docker
-    directory: /.tools/hadolint
+    directories:
+      - /.tools/hadolint
+      - /.tools/swift-format
     schedule:
       interval: weekly
 
