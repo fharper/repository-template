@@ -29,4 +29,4 @@ These fail with a message naming the file to delete when the project has none of
 | `check-zsh.yml` | zsh scripts with `zsh -n` and ZShellCheck | zsh scripts (also delete `.tools/zshellcheck/` and its line in the `gomod` entry of `.github/dependabot.yml`) |
 | `update-license.yml` | Copyright year in the license | Year in its license |
 
-The other workflows apply to every repository: commit messages, signed commits, issue labels and assignment, Markdown, links, spelling and style, YAML, GitHub Actions and GitHub configuration.
+The other workflows apply to every repository: commit messages, signed commits, tag names (semantic versioning, like `1.2.0`), issue labels and assignment, Markdown, links, spelling and style, YAML, GitHub Actions and GitHub configuration.
