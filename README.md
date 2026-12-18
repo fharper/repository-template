@@ -22,6 +22,7 @@ These fail with a message naming the file to delete when the project has none of
 | `check-homebrew.yml` | Homebrew casks and formulae with `brew test-bot`, which also installs and uninstalls every cask | Homebrew casks or formulae |
 | `check-json.yml` | JSON syntax | JSON |
 | `check-nodejs.yml` | JavaScript with ESLint and neostandard | `package.json` (also delete `.tools/eslint/`) |
+| `check-plist.yml` | Property list syntax | `.plist` files |
 | `check-shell.yml` | `sh`, `bash`, `dash` and `ksh` scripts with ShellCheck | shell scripts other than zsh (also delete `.tools/shellcheck/` and its line in the `pip` entry of `.github/dependabot.yml`) |
 | `check-svg.yml` | SVG files against SVG 1.1, which needs the XML declaration and SVG 1.1 DOCTYPE | SVG |
 | `check-swift.yml` | Swift with swift-format | Swift (also delete `.tools/swift-format/` and its line in the `docker` entry of `.github/dependabot.yml`) |
