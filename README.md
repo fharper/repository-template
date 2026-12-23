@@ -8,7 +8,13 @@ The starting point for my new repositories: community files, issue templates, De
 2. Replace the [license](LICENSE) if the project needs a different one.
 3. If you keep `update-license.yml`, turn on **Settings → Actions → General → Allow GitHub Actions to create and approve pull requests**. It's off by default and settings aren't copied from a template.
 4. Upload a social preview in **Settings → General → Social preview → Edit**: a PNG, JPG or GIF under 1 MB, ideally 1280×640. It's a setting, so it isn't copied from a template.
-5. Replace this README.
+5. Protect `main` in **Settings → Branches → Add classic branch protection rule** once the workflows you kept have run on `main`. Settings aren't copied from a template, so each repository needs its own rule:
+   - **Require a pull request before merging**, with **Require approvals** at 1 and **Dismiss stale pull request approvals when new commits are pushed**.
+   - **Require status checks to pass before merging**, with **Require branches to be up to date before merging** and every job of the `check-*.yml` workflows you kept, except `check-labels.yml` and `check-tags.yml`, which don't run on pull requests.
+   - **Require conversation resolution before merging**, **Require signed commits** and **Require linear history**.
+   - **Allow force pushes**, with **Specify who can force push** set to you alone.
+   - Leave **Allow deletions** off, and **Do not allow bypassing the above settings** off so your own pushes to `main` still go through.
+6. Replace this README.
 
 ## Workflows
 
