@@ -14,7 +14,12 @@ The starting point for my new repositories: community files, issue templates, De
    - **Require conversation resolution before merging**, **Require signed commits** and **Require linear history**.
    - **Allow force pushes**, with **Specify who can force push** set to you alone.
    - Leave **Allow deletions** off, and **Do not allow bypassing the above settings** off so your own pushes to `main` still go through.
-6. Replace this README.
+6. Turn on the security features in **Settings → Advanced Security**. They're settings too, so they aren't copied from a template:
+   - **Private vulnerability reporting**.
+   - **Dependabot alerts** and **Dependabot security updates**.
+   - **Secret Protection**, then **Push protection** in its section.
+   - **CodeQL analysis** under **Code Security**: **Set up → Default**, then **Enable CodeQL**. For Swift without an Xcode project or a Swift package, click **Edit** and leave Swift out, since its automatic build fails.
+7. Replace this README.
 
 ## Workflows
 
