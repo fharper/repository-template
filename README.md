@@ -19,7 +19,8 @@ The starting point for my new repositories: community files, issue templates, De
    - **Dependabot alerts** and **Dependabot security updates**.
    - **Secret Protection**, then **Push protection** in its section.
    - **CodeQL analysis** under **Code Security**: **Set up → Default**, then **Enable CodeQL**. For Swift without an Xcode project or a Swift package, click **Edit** and leave Swift out, since its automatic build fails.
-7. Replace this README.
+7. Turn on **Settings → General → Pull Requests → Automatically delete head branches**, so the branch of a merged pull request doesn't stay behind. It's off by default and settings aren't copied from a template.
+8. Replace this README.
 
 ## Workflows
 
